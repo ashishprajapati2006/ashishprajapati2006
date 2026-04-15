@@ -35,7 +35,6 @@
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h3>About Me</h3>
       <ul>
         <li>B.Tech IT student at RTU Kota, focused on AI, Machine Learning, and practical problem solving.</li>
         <li>Exploring data science, Python, and C++ with a strong interest in building useful projects.</li>
