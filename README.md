@@ -106,19 +106,34 @@
     <td width="50%">
       <h3>🌍 Multi-Language Translator</h3>
       <p>Fine-tuned mBART with an LSTM Seq2Seq fallback for flexible domain-specific translation and faster adaptation.</p>
-      <p><strong>Python · mBART · LSTM Seq2Seq · Hugging Face · Flask · Streamlit</strong></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/mBART-1D4ED8?style=flat-square&logo=huggingface&logoColor=white"/>
+      <img src="https://img.shields.io/badge/LSTM%20Seq2Seq-7C3AED?style=flat-square&logo=tensorflow&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Hugging%20Face-FF9D00?style=flat-square&logo=huggingface&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
     </td>
     <td width="50%">
       <h3>🧑‍💻 Face Mask Recognition System</h3>
       <p>Real-time face mask detection for single images, group photos, and live webcam inference using OpenCV-based pipelines.</p>
-      <p><strong>Python · TensorFlow · Keras · CNN · OpenCV · Streamlit · Flask</strong></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CNN-E11D48?style=flat-square&logo=pytorch&logoColor=white"/>
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3>🎬 Movie Sentiment Analysis System</h3>
       <p>End-to-end NLP workflow trained on IMDB data with embeddings, sequence padding, and a SimpleRNN binary classifier.</p>
-      <p><strong>Python · SimpleRNN · Keras · Word Embeddings · Streamlit</strong></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SimpleRNN-7C3AED?style=flat-square&logo=tensorflow&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Word%20Embeddings-0EA5E9?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
     </td>
     <td width="50%">
       <h3>🧠 Multiple Disease Prediction System</h3>
@@ -153,7 +168,10 @@
     <td width="50%">
       <h3>✨ Next Project (Coming Soon)</h3>
       <p>Currently building a new end-to-end AI application with practical deployment focus.</p>
-      <p><strong>Python · ML · Flask · Deployment</strong></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/ML-7C3AED?style=flat-square&logo=scikit-learn&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Deployment-16A34A?style=flat-square&logo=docker&logoColor=white"/>
     </td>
   </tr>
 </table>
@@ -176,9 +194,7 @@
 ## 📈 Contribution Overview
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashishprajapati2006&theme=github_dark" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ashishprajapati2006&theme=github_dark&utcOffset=5.5" />
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashishprajapati2006&theme=github_dark" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashishprajapati2006&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7C3AED&line=7C3AED&point=ffffff&area=true&custom_title=Monthly%20Contribution%20Activity" />
 </div>
 
 ---
