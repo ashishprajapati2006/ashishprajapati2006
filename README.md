@@ -35,6 +35,7 @@
 <table>
   <tr>
     <td width="62%" valign="top">
+      <h3>About Me</h3>
       <ul>
         <li>B.Tech IT student at RTU Kota, focused on AI, Machine Learning, and practical problem solving.</li>
         <li>Exploring data science, Python, and C++ with a strong interest in building useful projects.</li>
@@ -75,6 +76,14 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-1E3A8A?style=for-the-badge&logo=spacy&logoColor=white)
+![ANN](https://img.shields.io/badge/ANN-0EA5E9?style=for-the-badge&logo=keras&logoColor=white)
+![CNN](https://img.shields.io/badge/CNN-E11D48?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LLM](https://img.shields.io/badge/LLM-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-16A34A?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### 🌐 Web & Backend
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -83,6 +92,7 @@
 
 ### 🗄️ Database & DevOps
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -163,10 +173,12 @@
 
 ---
 
-## 📅 Contribution Activity by Month
+## 📈 Contribution Overview
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashishprajapati2006&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7C3AED&line=7C3AED&point=ffffff&area=true&custom_title=Monthly%20Contribution%20Activity" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashishprajapati2006&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ashishprajapati2006&theme=github_dark&utcOffset=5.5" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashishprajapati2006&theme=github_dark" />
 </div>
 
 ---
