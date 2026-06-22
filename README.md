@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Building+practical+AI%2FML+systems;Python+%7C+C%2B%2B+%7C+Data+Science;Turning+ideas+into+clean+working+products;Open+to+collaboration+and+internships)](https://git.io/typing-svg)
 
 <p>
-  <a href="https://portfolio-opal-alpha-95.vercel.app/">
+  <a href="https://portfolio2-uc45.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/ashishprajapati27">
