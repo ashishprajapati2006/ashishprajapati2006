@@ -41,7 +41,7 @@
         <li>Worked on Smart Automation, Jarvis AI Assistant, FWI Prediction Project, Multiple Disease Prediction System, and Student Performance System.</li>
         <li>Comfortable with Python, Pandas, NumPy, and scikit-learn.</li>
         <li>Open to collaborating on open-source and AI projects.</li>
-        <li><a href="https://portfolio-opal-alpha-95.vercel.app/">Portfolio Website</a></li>
+        <li><a href="https://portfolio2-uc45.vercel.app/">Portfolio Website</a></li>
         <li><a href="https://www.linkedin.com/in/ashishprajapati27">LinkedIn Profile</a></li>
       </ul>
     </td>
