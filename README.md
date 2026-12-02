@@ -157,22 +157,6 @@
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
     </td>
   </tr>
-  <tr>
-    <td width="50%">
-      <h3>🎓 Student Performance System</h3>
-      <p>Analyzes and predicts student academic performance using ML regression models with feature engineering.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-    </td>
-    <td width="50%">
-      <h3>✨ Next Project (Coming Soon)</h3>
-      <p>Currently building a new end-to-end AI application with practical deployment focus.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/ML-7C3AED?style=flat-square&logo=scikit-learn&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Deployment-16A34A?style=flat-square&logo=docker&logoColor=white"/>
-    </td>
-  </tr>
 </table>
 
 ---
